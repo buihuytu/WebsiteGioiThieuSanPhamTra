@@ -104,7 +104,7 @@ namespace WebBanTra.Controllers
             {
                 if (typeSort == "price" && sortOrder == "desc")
                 {
-                    ViewBag.Sort = "Giá cao đến thấp";
+                    ViewBag.Sort = "Giá";
                     lstProducts = db.tblProducts.Where(n => n.CateID == idCate && n.IsDelete == 0 && n.IsActive == 1).OrderByDescending(p => p.Price).ToPagedList(pageNumber, pageSize);
                 }
                 else if (typeSort == "price" && sortOrder == "asc")
